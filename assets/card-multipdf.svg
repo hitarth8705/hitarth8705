@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 156" width="560" height="156" fill="none">
+  <rect x="0.75" y="0.75" width="558.5" height="154.5" rx="12" fill="#0B0E14" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="0" y="0" width="560" height="2.5" rx="1" fill="#A78BFA" opacity="0.85" />
+  <text x="24" y="34" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15.5" font-weight="700">MultiPDF-RAG-Chatbot</text>
+  <text x="536" y="34" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">↗</text>
+  <text x="24" y="64" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">Upload multiple PDFs and query them in natural language</text>
+  <text x="24" y="84" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5">using Gemini embeddings, FAISS search &amp; QA chains.</text>
+  <circle cx="29" cy="126" r="5" fill="#38BDF8" />
+  <text x="41" y="130" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Python</text>
+  <text x="116" y="130" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">LangChain · FAISS · Gemini · Streamlit</text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" fill="none">
+  <defs>
+    <radialGradient id="indigoGlow" cx="82%" cy="30%" r="52%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="skyGlow" cx="16%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0" />
+      <stop offset="30%" stop-color="#818CF8" stop-opacity="0.95" />
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="75%" stop-color="#E0E7FF" />
+      <stop offset="100%" stop-color="#BAE6FD" />
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.06)" />
+    </pattern>
+    <clipPath id="bClip"><rect width="1200" height="300" rx="18" /></clipPath>
+  </defs>
+
+  <g clip-path="url(#bClip)">
+    <rect width="1200" height="300" fill="#0B0E14" />
+    <rect width="1200" height="300" fill="url(#dots)" />
+    <rect width="1200" height="300" fill="url(#indigoGlow)" />
+    <rect width="1200" height="300" fill="url(#skyGlow)" />
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#topBar)" />
+
+    <!-- Abstract flowing wave / neural orbits (distinct from portfolio diagram) -->
+    <g opacity="0.85">
+      <path d="M 650 250 C 780 180, 860 95, 1020 135 C 1110 158, 1155 110, 1210 70" stroke="url(#topBar)" stroke-width="1.8" fill="none" />
+      <path d="M 690 275 C 830 200, 910 120, 1070 165 C 1135 182, 1170 140, 1220 110" stroke="rgba(129,140,248,0.28)" stroke-width="1.2" stroke-dasharray="4 6" fill="none" />
+      <path d="M 730 55 C 860 115, 960 65, 1085 105 C 1140 122, 1175 150, 1210 175" stroke="rgba(56,189,248,0.25)" stroke-width="1.2" fill="none" />
+
+      <!-- Constellation Nodes -->
+      <circle cx="810" cy="145" r="4" fill="#818CF8" opacity="0.85">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="3.4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="960" cy="118" r="5" fill="#38BDF8" opacity="0.9">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="4.1s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1070" cy="165" r="3.5" fill="#A5B4FC" opacity="0.8" />
+      <circle cx="1085" cy="105" r="3.5" fill="#7DD3FC" opacity="0.85" />
+      <circle cx="910" cy="176" r="2.8" fill="#818CF8" opacity="0.65" />
+
+      <!-- Flowing luminous orbs -->
+      <circle r="3.8" fill="#38BDF8">
+        <animateMotion dur="5.2s" repeatCount="indefinite" path="M 650 250 C 780 180, 860 95, 1020 135 C 1110 158, 1155 110, 1210 70" />
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="5.2s" repeatCount="indefinite" />
+      </circle>
+      <circle r="3" fill="#A5B4FC">
+        <animateMotion dur="6.1s" begin="1.4s" repeatCount="indefinite" path="M 730 55 C 860 115, 960 65, 1085 105 C 1140 122, 1175 150, 1210 175" />
+        <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.12;0.88;1" dur="6.1s" begin="1.4s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Subtle floating ring -->
+      <circle cx="960" cy="118" r="16" stroke="rgba(56,189,248,0.28)" stroke-width="1" fill="none">
+        <animate attributeName="r" values="10;22;10" dur="4.2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.6;0;0.6" dur="4.2s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Minimal greeting pill -->
+    <g transform="translate(64, 58)">
+      <rect width="176" height="26" rx="13" fill="rgba(129,140,248,0.12)" stroke="rgba(129,140,248,0.38)" stroke-width="1" />
+      <circle cx="16" cy="13" r="3.5" fill="#38BDF8">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.5s" repeatCount="indefinite" />
+      </circle>
+      <text x="28" y="17" fill="#C7D2FE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">hey, i&apos;m hitarth 👋</text>
+    </g>
+
+    <!-- Display Name -->
+    <text x="64" y="148" fill="url(#nameGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-2.2">Hitarth Doshi</text>
+
+    <!-- Fresh human tagline -->
+    <text x="64" y="188" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="400">
+      Computer engineering student who builds &amp; <tspan fill="#7DD3FC" font-weight="500">stress-tests AI software.</tspan>
+    </text>
+
+    <!-- Bottom hairline metadata -->
+    <line x1="64" y1="238" x2="1136" y2="238" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+    <text x="64" y="266" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+      📍 Ahmedabad, India   ·   🎓 Class of 2027   ·   💻 Python / TypeScript / GenAI
+    </text>
+    <text x="1136" y="266" text-anchor="end" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
+      @hitarth8705
+    </text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.5" stroke="rgba(255,255,255,0.10)" stroke-width="1.5" fill="none" />
+  </g>
+</svg>
